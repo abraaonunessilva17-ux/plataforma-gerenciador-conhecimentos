@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@plugin "@tailwindcss/typography";
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tiptap ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+}
+
+.tiptap ol {
+  list-style: decimal;
+  margin-left: 1.5rem;
+}
+
+.tiptap li {
+  margin: 0.25rem 0;
+}
+
+.tiptap blockquote {
+  border-left: 4px solid #888;
+  padding-left: 1rem;
+  margin: 1rem 0;
+  font-style: italic;
+  color: #555;
+}
+
+.artigo ul, /*Ajusta altura entre as linhas de listas ol e ul*/
+.artigo ol {
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+
+.artigo li { /*Ajusta altura entre as linhas li de listas ol e ul.*/
+  margin-top: -4x;
+  margin-bottom: -4px;
+}
